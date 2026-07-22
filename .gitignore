@@ -1,0 +1,25 @@
+# Dataset (download from Kaggle, not stored in repo)
+*.csv
+*.parquet
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Spark
+spark-warehouse/
+metastore_db/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
