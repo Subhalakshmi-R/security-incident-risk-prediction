@@ -189,7 +189,7 @@ security-incident-risk-prediction/
 The notebook is designed for Google Colab, which provides a ready PySpark environment.
 
 1. Download the dataset from the [Kaggle link](https://www.kaggle.com/datasets/Microsoft/microsoft-security-incident-prediction) above.
-2. Open `DSCI_632_Final_Project_Code_sr3746.ipynb` in Google Colab.
+2. Open `Security_Incident_Risk_Project_Code.ipynb` in Google Colab.
 3. Install PySpark in the first cell if needed:
    ```python
    !pip install pyspark
